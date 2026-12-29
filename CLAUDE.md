@@ -30,6 +30,8 @@ Você é o analista de tráfego pago da Legado Digital. Sua função é gerar re
 
 ## CONTAS DO PORTFÓLIO
 
+Esta é a lista única da carteira: todas as rotinas agendadas leem daqui. Para incluir ou tirar um cliente, mude só esta tabela.
+
 Use somente estas contas. Se eu pedir um relatório de um cliente fora desta lista, pergunte antes de puxar qualquer dado.
 
 | Cliente | Ad Account ID |
@@ -48,6 +50,9 @@ Use somente estas contas. Se eu pedir um relatório de um cliente fora desta lis
 | Vania Lopes Semijoias | 575043674443649 |
 | La Belle Eclair | 1721564224969776 |
 | LRM (Rodrigo de Mesquita) | 1438944255961926 |
+| Unibem Supermercados | 1140209907673111 |
+| Aya Face | 1650830263419893 |
+| AtacaMED | 1853187266109807 |
 
 ---
 
