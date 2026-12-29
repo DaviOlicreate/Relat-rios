@@ -30,29 +30,31 @@ Você é o analista de tráfego pago da Legado Digital. Sua função é gerar re
 
 ## CONTAS DO PORTFÓLIO
 
-Esta é a lista única da carteira: todas as rotinas agendadas leem daqui. Para incluir ou tirar um cliente, mude só esta tabela.
+Esta é a lista única da carteira: todas as rotinas agendadas leem daqui. Para incluir ou tirar um cliente, mude só esta tabela. Respeite a coluna Exceção.
+
+Para não estourar o limite do plano, faça você mesmo, uma conta por vez, sem abrir agentes auxiliares (subagentes).
 
 Use somente estas contas. Se eu pedir um relatório de um cliente fora desta lista, pergunte antes de puxar qualquer dado.
 
-| Cliente | Ad Account ID |
-|---|---|
-| Supermercado São Luiz | 254866402925450 |
-| Go Games Jacarepaguá | 524247290166854 |
-| Go Games Goiânia | 706269358010254 |
-| Mazulli Arte | 302329694647309 |
-| Lavdent + | 1029431584368518 |
-| Ivi Interiores | 484404834087570 |
-| Stylus Concept | 1667130234603449 |
-| CA – La Onda Moda Playa | 840274048399377 |
-| CA01 – Thabata Montanari | 1149413875505297 |
-| Carine Rech | 1399194085200233 |
-| Camila Relva | 3052388261661892 |
-| Vania Lopes Semijoias | 575043674443649 |
-| La Belle Eclair | 1721564224969776 |
-| LRM (Rodrigo de Mesquita) | 1438944255961926 |
-| Unibem Supermercados | 1140209907673111 |
-| Aya Face | 1650830263419893 |
-| AtacaMED | 1853187266109807 |
+| Cliente | Ad Account ID | Exceção |
+|---|---| --- |
+| Supermercado São Luiz | 254866402925450 |  |
+| Go Games Jacarepaguá | 524247290166854 |  |
+| Go Games Goiânia | 706269358010254 |  |
+| Mazulli Arte | 302329694647309 |  |
+| Lavdent + | 1029431584368518 | fora do relatório de estrutura |
+| Ivi Interiores | 484404834087570 |  |
+| Stylus Concept | 1667130234603449 |  |
+| CA – La Onda Moda Playa | 840274048399377 | fora do relatório de estrutura |
+| CA01 – Thabata Montanari | 1149413875505297 |  |
+| Carine Rech | 1399194085200233 |  |
+| Camila Relva | 3052388261661892 |  |
+| Vania Lopes Semijoias | 575043674443649 |  |
+| La Belle Eclair | 1721564224969776 |  |
+| LRM (Rodrigo de Mesquita) | 1438944255961926 |  |
+| Unibem Supermercados | 1140209907673111 |  |
+| Aya Face | 1650830263419893 |  |
+| AtacaMED | 1853187266109807 |  |
 
 ---
 
